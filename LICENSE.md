@@ -1,4 +1,4 @@
-# 
+# VIP Ollama outils. Avec intégration de base de données vectorielle et mémoire contextuelle — optimisé pour des performances et une efficacité maximales.
 
 
 
